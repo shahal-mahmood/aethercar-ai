@@ -9,7 +9,7 @@ interface DeveloperConsoleProps {
   onAddLog: (log: string) => void;
 }
 
-// Low-level CAN DBC Database specifications representing ACSIA engineering schemas
+// Low-level CAN DBC Database specifications representing automotive engineering schemas
 const DBC_SCHEMA = [
   {
     msgId: '0x101',

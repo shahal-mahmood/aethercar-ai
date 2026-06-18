@@ -84,7 +84,7 @@ function App() {
             </div>
             <div className="flex items-center gap-1 mt-0.5">
               <span className="pulse-indicator pulse-nominal shrink-0"></span>
-              <span className="text-[9px] text-text-secondary uppercase tracking-widest font-semibold">ACSIA Trivandrum Cloud Sync: Active</span>
+              <span className="text-[9px] text-text-secondary uppercase tracking-widest font-semibold">AetherCar Cloud Sync: Active</span>
             </div>
           </div>
         </div>
@@ -275,7 +275,7 @@ function App() {
           <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
           <span>AURA FEED: <span className="text-cyan-400 font-mono font-medium">{systemLogs[systemLogs.length - 1]}</span></span>
         </div>
-        <span>Designed for ACSIA Technologies R&D Showcase • Technopark Trivandrum</span>
+        <span>AetherCar AI — Next-Gen Automotive Digital Cockpit • Technopark Trivandrum</span>
         <span className="flex items-center gap-1">
           <Calendar size={10} /> {new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })}
         </span>

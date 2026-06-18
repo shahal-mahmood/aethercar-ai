@@ -108,9 +108,9 @@ describe('AetherCar AI - Telematics & Diagnostic Engine Tests [ASPICE SWE.4]', (
       expect(res.speakText).toContain('autopilot engaged');
     });
 
-    it('should route connected GPS coordinates to ACSIA HQ when nav is commanded', () => {
-      const res = processCopilotCommand('Navigate to ACSIA Technologies', nominalState);
-      expect(res.stateUpdates?.gpsTarget).toBe('Technopark (ACSIA HQ)');
+    it('should route connected GPS coordinates to AetherCar HQ when nav is commanded', () => {
+      const res = processCopilotCommand('Navigate to AetherCar Headquarters', nominalState);
+      expect(res.stateUpdates?.gpsTarget).toBe('Technopark (AetherCar HQ)');
       expect(res.stateUpdates?.gpsEta).toBe(18);
     });
   });

@@ -217,7 +217,7 @@ export const VoiceCopilot: React.FC<VoiceCopilotProps> = ({
           </div>
         </div>
         <p className="text-[11px] text-center text-text-muted mt-1 px-4 leading-normal">
-          Suggest: <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Navigate to ACSIA Technologies")}>"Navigate to ACSIA"</span>, <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Run diagnostics")}>"Run diagnostics"</span> or <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Set sport drive mode")}>"Set sport mode"</span>
+          Suggest: <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Navigate to Technopark")}>"Navigate to Technopark"</span>, <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Run diagnostics")}>"Run diagnostics"</span> or <span className="text-cyan-400 cursor-pointer" onClick={() => handleCommandSubmit("Set sport drive mode")}>"Set sport mode"</span>
         </p>
       </div>
 

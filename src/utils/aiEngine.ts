@@ -284,11 +284,11 @@ export const processCopilotCommand = (
 
   // 3. Navigation
   if (cmd.includes('navigate') || cmd.includes('route') || cmd.includes('drive to') || cmd.includes('go to')) {
-    if (cmd.includes('technopark') || cmd.includes('acsia') || cmd.includes('company') || cmd.includes('office')) {
+    if (cmd.includes('technopark') || cmd.includes('hq') || cmd.includes('headquarters') || cmd.includes('company') || cmd.includes('office') || cmd.includes('aethercar')) {
       return {
-        responseText: `Plotting connected-car navigation path to **ACSIA Technologies Headquarters (Technopark, Trivandrum)**. Route selected via **NH66 Bypass**. Distance: **14.2 km**. ETA: **18 minutes**. ADAS autopilot routing active.`,
-        speakText: `Plotting route to Ak-see-a Technologies in Technopark, Trivandrum. Autopilot pathing activated.`,
-        stateUpdates: { gpsTarget: 'Technopark (ACSIA HQ)', gpsEta: 18, autonomousMode: true }
+        responseText: `Plotting connected-car navigation path to **AetherCar R&D Headquarters (Technopark, Trivandrum)**. Route selected via **NH66 Bypass**. Distance: **14.2 km**. ETA: **18 minutes**. ADAS autopilot routing active.`,
+        speakText: `Plotting route to AetherCar Headquarters in Technopark, Trivandrum. Autopilot pathing activated.`,
+        stateUpdates: { gpsTarget: 'Technopark (AetherCar HQ)', gpsEta: 18, autonomousMode: true }
       };
     }
     if (cmd.includes('airport') || cmd.includes('trivandrum airport')) {
@@ -306,7 +306,7 @@ export const processCopilotCommand = (
       };
     }
     return {
-      responseText: `GPS system ready. Please state the target location. Available shortcuts: *ACSIA Technopark*, *Trivandrum Airport*, *Kovalam Beach*.`,
+      responseText: `GPS system ready. Please state the target location. Available shortcuts: *Technopark HQ*, *Trivandrum Airport*, *Kovalam Beach*.`,
       speakText: `Where would you like to navigate?`
     };
   }
@@ -387,17 +387,17 @@ export const processCopilotCommand = (
     };
   }
 
-  // 8. ACSIA Technologies specific questions
-  if (cmd.includes('acsia') || cmd.includes('company') || cmd.includes('trivandrum') || cmd.includes('lila') || cmd.includes('who are you')) {
+  // 8. AetherCar specific questions
+  if (cmd.includes('aethercar') || cmd.includes('company') || cmd.includes('trivandrum') || cmd.includes('lila') || cmd.includes('who are you')) {
     return {
-      responseText: `I am **Aura**, the intelligent Gen AI Co-Pilot built for ACSIA Technologies. ACSIA is a global leader in automotive software, digital cockpits, and infotainment. I am integrated with **Lila**, our Developer SDK, which empowers automotive software developers with CAN message injection, MISRA-C code generation, and ASPICE requirement tracing. Welcome to our Trivandrum R&D center!`,
-      speakText: `I am Aura, the Gen AI Co-Pilot built for Ak-see-a Technologies. I am integrated with our Lila Developer Platform. Welcome to Technopark, Trivandrum!`
+      responseText: `I am **Aura**, the intelligent Gen AI Co-Pilot built for AetherCar. AetherCar is a next-generation platform for automotive software, digital cockpits, and infotainment. I am integrated with **Lila**, our Developer SDK, which empowers automotive software developers with CAN message injection, MISRA-C code generation, and ASPICE requirement tracing. Welcome to our Trivandrum R&D center!`,
+      speakText: `I am Aura, the Gen AI Co-Pilot built for AetherCar. I am integrated with our Lila Developer Platform. Welcome to Technopark, Trivandrum!`
     };
   }
 
   // Fallback AI conversation
   return {
-    responseText: `AetherCar AI Agent (Aura) understood: "${rawCommand}". Ready to assist with connected-car systems, routing, diagnostics, or drive calibrations. Type/speak "Navigate to ACSIA" or "Scan vehicle diagnostics".`,
+    responseText: `AetherCar AI Agent (Aura) understood: "${rawCommand}". Ready to assist with connected-car systems, routing, diagnostics, or drive calibrations. Type/speak "Navigate to Technopark" or "Scan vehicle diagnostics".`,
     speakText: `How can I assist you with the vehicle controls?`
   };
 };
@@ -465,7 +465,7 @@ export const processGeminiCommand = async (
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`;
 
   const systemInstructions = `
-You are Aura, the advanced Generative AI Connected-Car Co-Pilot for the AetherCar digital cockpit dashboard (developed by ACSIA Technologies).
+You are Aura, the advanced Generative AI Connected-Car Co-Pilot for the AetherCar digital cockpit dashboard.
 You are active in Trivandrum, Kerala (weather: 31°C, Sunny).
 Act professionally, helpful, and speak in a friendly companion style.
 You receive natural language commands from the driver. 
@@ -488,7 +488,7 @@ Current vehicle telematics parameters:
 DTC database lookup profiles: P0300 (Powertrain Misfire), U0100 (ECU Gateway Timeout), C0034 (Wheel Speed Sensor ABS fault), P0A80 (BMS Thermal battery balance).
 
 Trivandrum waypoint database navigation targets:
-1. 'Technopark (ACSIA HQ)' -> route: NH66 Bypass, distance: 14.2 km, eta: 18 mins. (autonomousMode: set true if navigation to ACSIA/Technopark is engaged).
+1. 'Technopark (AetherCar HQ)' -> route: NH66 Bypass, distance: 14.2 km, eta: 18 mins. (autonomousMode: set true if navigation to Technopark is engaged).
 2. 'Trivandrum Airport (TRV)' -> distance: 8.5 km, eta: 12 mins.
 3. 'Kovalam Beach' -> distance: 21.0 km, eta: 28 mins.
 
@@ -504,7 +504,7 @@ You MUST respond strictly in the following JSON format. Do not wrap in markdown 
     "hazardLights": boolean,
     "driveMode": "Eco" | "Comfort" | "Sport" | "Track",
     "autonomousMode": boolean,
-    "gpsTarget": "Technopark (ACSIA HQ)" | "Trivandrum Airport (TRV)" | "Kovalam Beach" | "",
+    "gpsTarget": "Technopark (AetherCar HQ)" | "Trivandrum Airport (TRV)" | "Kovalam Beach" | "",
     "gpsEta": number
   }
 }

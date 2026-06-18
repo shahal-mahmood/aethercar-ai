@@ -192,7 +192,7 @@ export const CockpitDashboard: React.FC<CockpitDashboardProps> = ({ vehicleState
       { x: 120, y: 125 },  // Lulu Mall Junction
       { x: 170, y: 95 },   // Kazhakootam Bypass
       { x: 230, y: 75 },   // Technopark Main Phase 1 Gate
-      { x: 270, y: 35 }    // ACSIA Technologies HQ Phase 3 (End)
+      { x: 270, y: 35 }    // Technopark Phase 3 (End)
     ];
 
     const drawGps = () => {
@@ -261,7 +261,7 @@ export const CockpitDashboard: React.FC<CockpitDashboardProps> = ({ vehicleState
       ctx.fillText("Lulu Mall", 100, 140);
       ctx.fillText("Kazhakootam", 155, 85);
       
-      // Draw ACSIA Destination Pin
+      // Draw Destination Pin
       const dest = path[path.length - 1];
       ctx.fillStyle = '#a855f7';
       ctx.shadowBlur = 10;
@@ -271,7 +271,7 @@ export const CockpitDashboard: React.FC<CockpitDashboardProps> = ({ vehicleState
       ctx.fill();
       ctx.shadowBlur = 0;
       ctx.fillStyle = '#f3f4f6';
-      ctx.fillText("ACSIA HQ (Technopark)", dest.x - 70, dest.y - 10);
+      ctx.fillText("Technopark HQ", dest.x - 50, dest.y - 10);
 
       // Draw Simulated Connected Car (Position Marker)
       if (currentSegment < segmentCount) {
@@ -451,7 +451,7 @@ export const CockpitDashboard: React.FC<CockpitDashboardProps> = ({ vehicleState
           </div>
         </div>
 
-        {/* GPS Map route to ACSIA */}
+        {/* GPS Map route to Technopark */}
         <div className="glass-panel p-4 flex flex-col min-h-[220px]">
           <div className="flex items-center justify-between border-b border-white border-opacity-5 pb-2 mb-3">
             <div className="flex items-center gap-1.5">

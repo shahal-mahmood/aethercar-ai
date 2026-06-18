@@ -14,7 +14,7 @@
 
 ## 🎯 Why This Project?
 
-Modern automotive software companies like **ACSIA Technologies** operate at the intersection of **Connected Cars**, **Generative AI**, and **Safety-Critical Embedded Systems**. This project mirrors exactly that — combining:
+Modern automotive software engineering operates at the intersection of **Connected Cars**, **Generative AI**, and **Safety-Critical Embedded Systems**. This project mirrors exactly that — combining:
 
 - **Live LLM-powered vehicle control** via Google Gemini API
 - **Real-time CAN bus hex simulation** using standard DBC schema encoding
@@ -30,7 +30,7 @@ Modern automotive software companies like **ACSIA Technologies** operate at the 
 |---|---|
 | **Circular Speed & Battery Gauges** | SVG arc gauges with smooth animated CAN telemetry updates |
 | **ADAS Perception Canvas** | Canvas-rendered 3D lane sweep with bounding-box detection, obstacle warnings, and collision alerts |
-| **GPS Navigation Simulator** | Live animated NH66 Trivandrum route map from Airport → Technopark (ACSIA HQ) |
+| **GPS Navigation Simulator** | Live animated NH66 Trivandrum route map from Airport → Technopark (AetherCar HQ) |
 | **Drive Mode Calibration** | Eco / Comfort / Sport / Track profiles adjusting RPM and control authority |
 
 ### 🤖 Aura AI Voice Co-Pilot
@@ -77,10 +77,10 @@ AetherCar AI features **agentic LLM integration** using Gemini 1.5 Flash. When a
 
 ```json
 {
-  "responseText": "Plotting route to ACSIA Technologies Technopark via NH66 bypass...",
-  "speakText": "Navigating to ACSIA Technologies. ETA 18 minutes.",
+  "responseText": "Plotting route to AetherCar Headquarters at Technopark via NH66 bypass...",
+  "speakText": "Navigating to AetherCar Headquarters. ETA 18 minutes.",
   "stateUpdates": {
-    "gpsTarget": "Technopark (ACSIA HQ)",
+    "gpsTarget": "Technopark (AetherCar HQ)",
     "gpsEta": 18,
     "autonomousMode": true
   }
@@ -147,7 +147,7 @@ Once running, try these commands in the Aura AI chat or voice:
 
 | Command | Effect |
 |---|---|
-| `"Navigate to ACSIA Technologies"` | Plots GPS route to Technopark, sets ETA, engages ADAS |
+| `"Navigate to Technopark"` | Plots GPS route to Technopark, sets ETA, engages ADAS |
 | `"Set sport drive mode"` | Adjusts RPM, throttle mapping, gauge color changes |
 | `"Lower temperature to 19 degrees"` | Updates cabin climate CAN frame |
 | `"Activate autopilot"` | Engages ADAS Level 3 lane centering overlay on canvas |
